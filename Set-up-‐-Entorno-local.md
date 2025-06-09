@@ -3,7 +3,7 @@
 ## Requisitos Previos
 Antes de iniciar, asegúrate de tener instalados los siguientes componentes:
 
-- **Servidor web** (en producción hay Apache) [[Descargar](https://www.apachefriends.org/es/index.html)](https://www.apachefriends.org/es/index.html)
+- **Servidor web** (en producción hay Apache) [Descargar](https://www.apachefriends.org/es/index.html)
 - **PHP** → [[Descargar PHP](https://www.php.net/downloads)](https://www.php.net/downloads)
 - **MySQL** (incluido en XAMPP o instalar por separado) → [[Descargar MySQL](https://dev.mysql.com/downloads/mysql/)](https://dev.mysql.com/downloads/mysql/)
 - **Composer** (gestor de dependencias de PHP) → [[Descargar Composer](https://getcomposer.org/)](https://getcomposer.org/)
