@@ -28,13 +28,13 @@ cp .env.example .env
 ```
 Cambiar los siguientes valores:
 - **Base de datos**:
-* DB_CONNECTION=mysql
-* DB_HOST=mysql
-* DB_PORT=3306
-* DB_DATABASE=laravel
-* DB_USERNAME=sail
-* DB_PASSWORD=password
-* DB_BACKUP_PATH="app/backups"
+  * DB_CONNECTION=mysql
+  * DB_HOST=mysql
+  * DB_PORT=3306
+  * DB_DATABASE=laravel
+  * DB_USERNAME=sail
+  * DB_PASSWORD=password
+  * DB_BACKUP_PATH="app/backups"
 
 - **Configuraciones de Google**: GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET, GOOGLE_REDIRECT, GOOGLE_REFRESH_TOKEN, GOOGLE_DRIVE_ESTIMATES_FOLDER_ID, GOOGLE_DRIVE_INVOICES_FOLDER_ID, GOOGLE_DRIVE_BACKUPS_FOLDER_ID.
 
