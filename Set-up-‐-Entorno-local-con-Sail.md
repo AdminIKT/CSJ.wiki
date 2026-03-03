@@ -104,13 +104,20 @@ Sail ya crea automáticamente una base de datos `testing`.
 <server name="DB_DATABASE" value="testing"/>
 ```
 
-### 2. Crear el esquema de test
+### 2. Crear .env.testing
+
+```bash
+cp .env .env.testing
+```
+Editar el archivo y Aapuntar a la base de datos de testing: DB_DATABASE=testing
+
+### 3. Crear el esquema de test
 
 ```bash
 ./vendor/bin/sail artisan doctrine:schema:create --env=testing
 ```
 
-### 3. Ejecutar los tests
+### 4. Ejecutar los tests
 
 Todos los tests:
 ```bash
