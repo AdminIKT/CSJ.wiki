@@ -2,7 +2,7 @@
 
 ## Requisitos previos
 
-- Instalar [[Docker](https://docs.docker.com/engine/install/ubuntu/)](https://docs.docker.com/engine/install/ubuntu/)
+- Instalar [Docker](https://docs.docker.com/engine/install/ubuntu/)
 
 > Tras instalar Docker, añade tu usuario al grupo docker para no tener que usar `sudo`:
 > ```bash
