@@ -136,8 +136,9 @@ Un test concreto:
 | Comando | Descripción |
 |---|---|
 | `./vendor/bin/sail up -d` | Iniciar contenedores en segundo plano |
-| `./vendor/bin/sail down` | Parar contenedores |
-| `./vendor/bin/sail down -v` | Parar contenedores y eliminar volúmenes (⚠️ borra la BBDD) |
+| `./vendor/bin/sail stop` | Parar contenedores |
+| `./vendor/bin/sail down` | Eliminar contenedores |
+| `./vendor/bin/sail down -v` | Eliminar contenedores y volúmenes (⚠️ borra la BBDD) |
 | `./vendor/bin/sail mysql` | Acceder a MySQL |
 | `./vendor/bin/sail artisan ...` | Ejecutar comandos Artisan |
 | `./vendor/bin/sail composer ...` | Ejecutar comandos Composer |
